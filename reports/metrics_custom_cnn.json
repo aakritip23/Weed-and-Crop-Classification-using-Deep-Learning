@@ -1,0 +1,21 @@
+{
+  "model": "custom_cnn",
+  "threshold_from_val": 0.32999999999999996,
+  "n_test": 337,
+  "test": {
+    "accuracy": 0.9703,
+    "precision_weed": 0.96,
+    "recall_weed": 0.973,
+    "f1_weed": 0.9664,
+    "roc_auc": 0.977,
+    "pr_auc": 0.9668
+  },
+  "test_at_0.5": {
+    "accuracy": 0.9703,
+    "precision_weed": 0.96,
+    "recall_weed": 0.973,
+    "f1_weed": 0.9664,
+    "roc_auc": 0.977,
+    "pr_auc": 0.9668
+  }
+}
