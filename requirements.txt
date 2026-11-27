@@ -1,0 +1,12 @@
+tensorflow==2.19.*
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+pillow
+opencv-python-headless
+pyyaml
+kaggle
+pytest
+streamlit

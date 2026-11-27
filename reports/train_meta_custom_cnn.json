@@ -1,0 +1,10 @@
+{
+  "model": "custom_cnn",
+  "epochs_run": 9,
+  "train_minutes": 10.3,
+  "params": 1208161,
+  "class_weights": {
+    "0": 0.8725743855109961,
+    "1": 1.1710069444444444
+  }
+}

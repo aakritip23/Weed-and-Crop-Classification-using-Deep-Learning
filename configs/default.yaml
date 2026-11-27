@@ -1,0 +1,20 @@
+# Paths are relative to the project root.
+paths:
+  raw: data/raw
+  processed: data/processed
+  models: models
+  reports: reports
+
+data:
+  image_size: 128          # patches are resized to image_size x image_size
+  patch_margin: 0.10       # extra context around each bounding box (fraction of box size)
+  min_box_px: 24           # skip tiny boxes (too little information)
+  split: [0.70, 0.15, 0.15]  # train / val / test, grouped by source photo
+  classes: [crop, weed]    # index 0 = crop, 1 = weed (weed is the positive class)
+
+train:
+  seed: 42
+  batch_size: 32
+  epochs: 40
+  learning_rate: 0.001
+  early_stopping_patience: 8

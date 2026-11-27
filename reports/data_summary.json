@@ -1,0 +1,18 @@
+{
+  "photos": 1300,
+  "scenes": 309,
+  "scenes_per_split": {
+    "train": 216,
+    "val": 46,
+    "test": 47
+  },
+  "patches": {
+    "train/crop": 773,
+    "train/weed": 576,
+    "val/crop": 230,
+    "val/weed": 136,
+    "test/crop": 189,
+    "test/weed": 148
+  },
+  "skipped_small_boxes": 20
+}
